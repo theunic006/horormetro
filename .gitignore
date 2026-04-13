@@ -1,0 +1,14 @@
+# Docker volumes / data
+docker/mysql/data/
+
+# Environment files at root (el .env de src/ ya está cubierto por src/.gitignore)
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-[#0f0f1e] text-gray-100 antialiased;
+    }
+}
+
+@layer components {
+    .form-section {
+        @apply bg-[#1a1a2e] rounded-xl p-6 border border-gray-700/50;
+    }
+    .form-section-title {
+        @apply text-lg font-bold text-white mb-4 flex items-center gap-2;
+    }
+    .form-section-title::before {
+        content: '';
+        @apply w-1 h-6 bg-emerald-500 rounded-full inline-block;
+    }
+    .form-label {
+        @apply block text-sm font-medium text-gray-300 mb-1;
+    }
+    .form-label-required::after {
+        content: ' *';
+        @apply text-red-400;
+    }
+    .form-input {
+        @apply w-full bg-[#16162a] border border-gray-600 rounded-lg px-4 py-2.5 text-gray-100 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-all duration-200;
+    }
+    .form-select {
+        @apply w-full bg-[#16162a] border border-gray-600 rounded-lg px-4 py-2.5 text-gray-100 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-all duration-200 appearance-none cursor-pointer;
+    }
+    .btn-primary {
+        @apply bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-2.5 rounded-lg transition-all duration-200 flex items-center gap-2;
+    }
+    .btn-secondary {
+        @apply bg-gray-700 hover:bg-gray-600 text-gray-200 font-semibold px-6 py-2.5 rounded-lg transition-all duration-200 border border-gray-500;
+    }
+    .btn-danger {
+        @apply bg-red-600 hover:bg-red-700 text-white font-semibold px-6 py-2.5 rounded-lg transition-all duration-200;
+    }
+}
